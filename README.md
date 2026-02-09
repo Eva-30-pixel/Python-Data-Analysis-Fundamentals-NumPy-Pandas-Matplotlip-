@@ -27,6 +27,8 @@ It provides examples of loading datasets, cleaning data, calculating statistics,
 - Save processed datasets  
 
 ---
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]
+(https://colab.research.google.com/github/YOUR_USERNAME/YOUR_REPO/blob/main/notebook.ipynb)
+)
 
-## 📂 Repository Structure
 
